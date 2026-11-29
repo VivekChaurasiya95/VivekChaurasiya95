@@ -182,7 +182,7 @@
 
 <p align="center">
   <a href="https://github.com/VivekChaurasiya95">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VivekChaurasiya95&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VivekChaurasiya95&langs_count=8&layout=compact&theme=tokyonight&border_radius=10" alt="Top Languages" />
   </a>
 </p>
 
@@ -192,7 +192,7 @@
 
 <p align="center">
   <a href="https://github.com/VivekChaurasiya95">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VivekChaurasiya95&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="VivekChaurasiya95's GitHub Stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=VivekChaurasiya95&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="VivekChaurasiya95's GitHub Stats" />
   </a>
 </p>
 
