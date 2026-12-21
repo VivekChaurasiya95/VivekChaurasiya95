@@ -66,14 +66,14 @@
 ```jsonc
 {
   "name": "Vivek Chaurasiya",
-  "role": "Computer Science Student & Full-Stack Developer 💻",
-  "opportunity_status": "Actively Seeking SWE / Full-Stack Internships 🎯",
+  "role": "Computer Science Student & Full-Stack Developer",
+  "opportunity_status": "Actively Seeking SWE / Full-Stack Internships",
   "current_focus": [
     "Full-Stack Web Development (React.js, Node.js, Express)",
     "Data Structures & Algorithms in C++ (Competitive Problem Solving)"
   ],
   "seeking_mentorship_in": [
-    "System Design & Scalable Architecture (Eager to learn from experienced devs 💡)",
+    "System Design & Scalable Architecture (Eager to learn from experienced devs)",
     "Distributed Systems, Microservices & Database Optimization"
   ],
   "open_to_collaborate": [
